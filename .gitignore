@@ -1,0 +1,5 @@
+# Generated runtime artifacts
+windows/app.bin
+windows/burn.log
+windows/burn_tool.log
+*.log
